@@ -1,0 +1,6 @@
+[
+  {"mac": "AA:BB:CC:DD:EE:01", "rssi": -85, "timestamp": 0, "adv_hex": "0201060C094465736B2D626561636F6E020AC5"},
+  {"mac": "AA:BB:CC:DD:EE:01", "rssi": -72, "timestamp": 2, "adv_hex": "0201060C094465736B2D626561636F6E020AC5"},
+  {"mac": "AA:BB:CC:DD:EE:01", "rssi": -64, "timestamp": 4, "adv_hex": "0201060C094465736B2D626561636F6E020AC5"},
+  {"mac": "AA:BB:CC:DD:EE:02", "rssi": -91, "timestamp": 4, "adv_hex": "0201060B0948616C6C2D626561636F6E020AC5"}
+]
